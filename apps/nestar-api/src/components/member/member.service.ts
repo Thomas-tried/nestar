@@ -10,6 +10,8 @@ import { MemberStatus } from '../../libs/enums/member.enums';
 export class MemberService {
 	constructor(@InjectModel('Member') private readonly memberModel: Model<Member>) {}
 
+	//////////// signup /////////////
+
 	public async signup(input: MemberInput): Promise<Member> {
 		// TODO: Hash password
 		try {
@@ -21,6 +23,8 @@ export class MemberService {
 			throw new BadRequestException(err);
 		}
 	}
+
+	//////////// login /////////////
 
 	public async login(input: LoginInput): Promise<Member> {
 		const { memberNick, memberPassword } = input;

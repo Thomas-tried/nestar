@@ -9,6 +9,8 @@ import { Member } from '../../libs/dto/member/member';
 export class MemberResolver {
 	constructor(private readonly memberService: MemberService) {}
 
+	//////////// signup /////////////
+
 	@Mutation(() => Member)
 	@UsePipes(ValidationPipe)
 	public async signup(@Args('input') input: MemberInput): Promise<Member> {
@@ -21,6 +23,8 @@ export class MemberResolver {
 			throw new InternalServerErrorException(err);
 		}
 	}
+
+	//////////// login /////////////
 
 	@Mutation(() => Member)
 	@UsePipes(ValidationPipe)
