@@ -128,6 +128,8 @@ export class MemberResolver {
 		return url;
 	}
 
+	///////////// imagesUploader //////////////
+
 	@UseGuards(AuthGuard)
 	@Mutation((returns) => [String])
 	public async imagesUploader(
