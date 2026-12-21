@@ -34,4 +34,4 @@ export const lookupMember = {
 		foreignField: '_id',
 		as: 'memberData',
 	},
-};
+}; // fe: for each property, find the member whose _id equals this property's memberId, and put the result in memberData
