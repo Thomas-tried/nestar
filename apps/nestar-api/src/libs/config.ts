@@ -59,10 +59,6 @@ export const lookupAuthMemberLiked = (memberId: T, targetRefId: string = '$_id')
 		},
 	};
 };
-interface LookupAuthMemberFollowed {
-	followerId: T;
-	followingId: string;
-}
 
 export const lookupAuthMemberFollowed = (input: LookupAuthMemberFollowed) => {
 	const { followerId, followingId } = input;
@@ -95,6 +91,11 @@ export const lookupAuthMemberFollowed = (input: LookupAuthMemberFollowed) => {
 		},
 	};
 };
+
+interface LookupAuthMemberFollowed {
+	followerId: T;
+	followingId: string;
+}
 
 export const lookupMember = {
 	$lookup: {
